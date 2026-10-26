@@ -1,7 +1,7 @@
 from src.extensions import db
 from werkzeug.security import generate_password_hash, check_password_hash
 
-ROLES = ('rrhh', 'seguridad', 'jefatura')
+ROLES = ('rrhh', 'seguridad', 'Admin')
 
 
 class Usuario(db.Model):
