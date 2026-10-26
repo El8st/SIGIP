@@ -22,6 +22,6 @@ Sistema Integral de Gestión de Incorporación de Personal (SIGIP) para Softland
 
 ## 3. Tecnologías previstas
 
-* **Backend:** Python con Flask[cite: 81]
-* **Frontend:** React / Aplicación Web Progresiva (PWA)[cite: 78, 81]
-* **Base de Datos:** MySQL / MariaDB[cite: 81]
+* **Backend:** Python con Flask
+* **Frontend:** React / Aplicación Web Progresiva (PWA)
+* **Base de Datos:** MySQL / MariaDB
