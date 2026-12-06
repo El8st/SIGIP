@@ -1,0 +1,24 @@
+{
+  "name": "SIGIP - Gestión de Incorporación",
+  "short_name": "SIGIP",
+  "description": "Sistema Integral de Gestión de Incorporación de Personal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#EEEEEE",
+  "theme_color": "#182A8C",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./logo-sigip.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-sigip.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

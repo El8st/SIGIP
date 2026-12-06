@@ -1,4 +1,7 @@
-.env
 venv/
+.venv/
 __pycache__/
 *.pyc
+.env
+backend/src/uploads/*
+!backend/src/uploads/.gitkeep
