@@ -1,6 +1,6 @@
 const API_URL = window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost"
-  ? "https://sigip-production.up.railway.app"
-  : "https://TU-BACKEND-SIGIP.onrender.com";
+  ? "http://127.0.0.1:5000"
+  : "https://sigip-production.up.railway.app";
 
 // Registro de Service Worker para PWA (instalable en navegador y celular)
 if ("serviceWorker" in navigator) {
