@@ -30,13 +30,14 @@ CREATE TABLE aspirantes (
     correo_jefe_area VARCHAR(100) NOT NULL, -- A quien se enviará el correo final
     puntaje_total DECIMAL(5,2) DEFAULT 0.00,
     estado ENUM(
-        'PENDIENTE_PRUEBA',
-        'APLICA_TECNICAMENTE',
-        'NO_APLICA',
-        'ANTECEDENTES_APROBADOS',
-        'ANTECEDENTES_RECHAZADOS',
-        'NOTIFICADO_JEFE'
-    ) DEFAULT 'PENDIENTE_PRUEBA',
+    'PENDIENTE_PRUEBA',
+    'APLICA_TECNICAMENTE',
+    'NO_APLICA',
+    'ANTECEDENTES_APROBADOS',
+    'ANTECEDENTES_RECHAZADOS',
+    'NOTIFICADO_JEFE',
+    'ENVIADO_JEFE'
+) DEFAULT 'PENDIENTE_PRUEBA',
     registrado_por INT NOT NULL,
     creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (registrado_por) REFERENCES usuarios(id)

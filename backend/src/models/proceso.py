@@ -14,16 +14,17 @@ class Aspirante(db.Model):
     correo_jefe_area = db.Column(db.String(100), nullable=False)
     puntaje_total = db.Column(db.Numeric(5, 2), default=0.00)
     estado = db.Column(
-        db.Enum(
-            "PENDIENTE_PRUEBA",
-            "APLICA_TECNICAMENTE",
-            "NO_APLICA",
-            "ANTECEDENTES_APROBADOS",
-            "ANTECEDENTES_RECHAZADOS",
-            "NOTIFICADO_JEFE",
-        ),
-        default="PENDIENTE_PRUEBA",
-    )
+    db.Enum(
+        "PENDIENTE_PRUEBA",
+        "APLICA_TECNICAMENTE",
+        "NO_APLICA",
+        "ANTECEDENTES_APROBADOS",
+        "ANTECEDENTES_RECHAZADOS",
+        "NOTIFICADO_JEFE",
+        "ENVIADO_JEFE",
+    ),
+    default="PENDIENTE_PRUEBA",
+)
     registrado_por = db.Column(db.Integer, db.ForeignKey("usuarios.id"), nullable=False)
     creado_en = db.Column(db.DateTime, default=datetime.utcnow)
 
